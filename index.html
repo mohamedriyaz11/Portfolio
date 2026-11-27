@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#0d0c0e" />
+    <meta name="description" content="Mohamed Riyaz I is a full stack developer and computer science engineering student building responsive web applications, REST APIs, and practical machine learning projects." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mohamed Riyaz I | Full Stack Developer" />
+    <meta property="og:description" content="Explore Mohamed Riyaz I’s full-stack work, machine learning projects, and internship experience." />
+    <meta property="og:image" content="./portrait.webp" />
+    <meta property="og:image:alt" content="Portrait of Mohamed Riyaz I" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" type="image/svg+xml" href="./mark.svg" />
+    <title>Mohamed Riyaz I | Full Stack Developer</title>
+    <script>
+      try {
+        const saved = localStorage.getItem('riyaz-theme')
+        if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved
+        if (location.hash.length <= 1 && !sessionStorage.getItem('riyaz-intro')) {
+          document.documentElement.dataset.intro = 'pending'
+        }
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Mohamed Riyaz I · Full Stack Developer. <a href="./Mohamed_Riyaz_Resume.pdf">Read my résumé</a> or <a href="mailto:mohamedriyazi335@gmail.com">email me</a>.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
