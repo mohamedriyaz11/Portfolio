@@ -76,7 +76,7 @@ export default function Hero({ brandRef, flight }) {
           <p className="hero-summary">{profile.summary}</p>
           <div className="hero-actions flex flex-wrap items-center gap-3">
             <MagneticLink className="button button-primary" href="#contact">Hire me <ArrowUpRight size={18} aria-hidden="true" /></MagneticLink>
-            <MagneticLink className="button button-secondary" href={profile.resume} download>Download résumé <Download size={17} aria-hidden="true" /></MagneticLink>
+            <MagneticLink className="button button-secondary" href={profile.resume} download>Download Resume <Download size={17} aria-hidden="true" /></MagneticLink>
           </div>
         </div>
         <div className="hero-visual">
